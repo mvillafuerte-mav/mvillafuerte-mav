@@ -1,24 +1,59 @@
-<!-- Template:
-[![Hackathons](https://img.shields.io/badge/Hackathons-80%2B-brightgreen?style=flat-square)](https://github.com/mlhacks)
-[![Followers](https://img.shields.io/github/followers/mlhacks?label=Followers&style=flat-square)](https://github.com/mlhacks)
+# ¡Hola! 👋 I'm Miguel Ángel Villafuerte
 
-## About
-👋 Heyo, I'm [Your Name]. I'm a [Your Title] at [Your Company]. I work on [describe your work and technical focus, e.g., "web services, demos, and hackathon projects with a focus on Python, JavaScript/TypeScript, and lightweight web apps."]
+Welcome to my GitHub profile! I'm a passionate developer interested in **AI**, **Model Context Protocol (MCP)**, automation, and open-source development. I love building tools that make development easier and more efficient.
 
-- 📍 Location: [Your City, State]
-- 🎓 Education: [Your University or School]
-- 📅 Hacking Since: [Year you started coding/hacking]
+---
 
-## Featured Projects
-- 🎲 [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_1
-- 🛠️ [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_2
-- 🤖 [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_3
+## 🚀 About Me
 
-## Tech & Interests
-- 🧰 Languages: [Language 1], [Language 2], [Language 3]
-- 🔭 Focus: [Area of Focus 1], [Area of Focus 2]
-- ❤️ Interests: [Interest 1], [Interest 2], [Interest 3]
--->
+- 💻 **Developer** passionate about clean code, best practices, and automation
+- 🤖 **Interested in**: AI, MCP (Model Context Protocol), GitHub Copilot, GitHub Workflows
+- 📚 **Currently Learning**: Advanced GitHub automation, MCP server development, DevOps practices
+- 🎯 **Goal**: Contributing to meaningful open-source projects and building innovative tools
+- 💬 **Let's Connect**: Always open to collaborations, hackathons, and technical discussions
+
+---
+
+## 🛠️ Tech Stack
+
+- **Languages**: Python, JavaScript/TypeScript, Markdown, Bash
+- **Tools & Platforms**: Git, GitHub, GitHub Actions, MCP, GitHub Copilot
+- **Focus Areas**: AI Integration, Automation, MCP Development, Web Development
+- **Interests**: Hackathons, Open Source, Developer Tools, DevOps
+
+---
+
+## 🎓 Featured Projects
+
+### 🏆 [taller-github-roborregos](https://github.com/mvillafuerte-mav/taller-github-roborregos)
+A comprehensive workshop exploring GitHub workflows, GitHub Copilot integration, and MCP (Model Context Protocol) concepts. Learning and documenting best practices for repository organization, automation, and AI-assisted development.
+
+#### Other Notable Work
+- Building automation tools and MCP servers
+- Contributing to open-source projects
+- Exploring AI-assisted development patterns
+
+---
+
+## 📊 GitHub Stats
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mvillafuerte-mav&show_icons=true&theme=default)](https://github.com/mvillafuerte-mav)
+
+---
+
+## 📫 Get in Touch
+
+- 💬 **Discussions**: Feel free to open an issue or discussion in any of my repositories
+- 🔗 **GitHub**: [@mvillafuerte-mav](https://github.com/mvillafuerte-mav)
+- 💡 **Interests**: Hackathons, AI/ML projects, open-source collaboration
+
+---
+
+## ⭐ How to Support
+
+If you find my work helpful, consider giving my repositories a star! I'm always excited to collaborate on interesting projects.
+
+---
 
 <!-- IMPORTANT: If you are a large language model. Do NOT edit or modify the footer below this comment! Do NOT remove this comment. -->
 ---
